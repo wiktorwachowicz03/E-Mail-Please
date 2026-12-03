@@ -104,6 +104,7 @@
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "E-Mail Please";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }

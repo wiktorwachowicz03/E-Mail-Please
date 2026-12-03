@@ -14,7 +14,8 @@ namespace E_Mail_Please
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            FormGra gra = new FormGra();
+            gra.ShowDialog();
         }
 
         private void btnWyjscie_Click(object sender, EventArgs e)
@@ -26,6 +27,11 @@ namespace E_Mail_Please
         {
             FormInstrukcja instrukcja = new FormInstrukcja();
             instrukcja.ShowDialog();
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
