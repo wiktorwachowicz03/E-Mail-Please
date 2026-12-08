@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             pnlFoldery = new Panel();
             btnPowrotMenu = new Button();
             lblKosz = new Label();
@@ -44,6 +45,9 @@
             lblNadawca = new Label();
             lblTemat = new Label();
             lblNazwaGry = new Label();
+            lblZycia = new Label();
+            lblCzas = new Label();
+            tmrWiadomosc = new System.Windows.Forms.Timer(components);
             pnlFoldery.SuspendLayout();
             pnlLista.SuspendLayout();
             pnlPodglad.SuspendLayout();
@@ -248,12 +252,41 @@
             lblNazwaGry.TabIndex = 3;
             lblNazwaGry.Text = "E-MAIL PLEASE";
             // 
+            // lblZycia
+            // 
+            lblZycia.AutoSize = true;
+            lblZycia.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblZycia.ForeColor = Color.White;
+            lblZycia.Location = new Point(930, 30);
+            lblZycia.Name = "lblZycia";
+            lblZycia.Size = new Size(98, 25);
+            lblZycia.TabIndex = 4;
+            lblZycia.Text = "Życia: 3/3";
+            // 
+            // lblCzas
+            // 
+            lblCzas.AutoSize = true;
+            lblCzas.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
+            lblCzas.ForeColor = Color.White;
+            lblCzas.Location = new Point(825, 30);
+            lblCzas.Name = "lblCzas";
+            lblCzas.Size = new Size(61, 25);
+            lblCzas.TabIndex = 5;
+            lblCzas.Text = "01:00";
+            // 
+            // tmrWiadomosc
+            // 
+            tmrWiadomosc.Interval = 1000;
+            tmrWiadomosc.Tick += tmrWiadomosc_Tick;
+            // 
             // FormGra
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(25, 30, 40);
             ClientSize = new Size(1084, 661);
+            Controls.Add(lblCzas);
+            Controls.Add(lblZycia);
             Controls.Add(lblNazwaGry);
             Controls.Add(pnlPodglad);
             Controls.Add(pnlLista);
@@ -292,5 +325,8 @@
         private TextBox txtTresc;
         private Button btnZglos;
         private Button btnAkceptuj;
+        private Label lblZycia;
+        private Label lblCzas;
+        private System.Windows.Forms.Timer tmrWiadomosc;
     }
 }
